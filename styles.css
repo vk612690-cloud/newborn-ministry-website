@@ -42,34 +42,36 @@ input,button{font:inherit}button:disabled{opacity:.5;cursor:not-allowed}
   padding: 5px 12px;
   border-radius: 4px;
 }
-.site-header .brand strong {
-  font-size: 30px !important;
-  font-weight: 800;
-}
-
-.site-header .brand small {
-  font-size: 16px !important;
-}
 .site-header .brand {
-  gap: 12px;
+  display: flex;
   align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.site-header .brand-logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .site-header .brand strong {
+  display: block;
   font-size: 23px !important;
   font-weight: 800;
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
   line-height: 1.2;
-  color: #10243e;
+  color: var(--navy);
 }
 
 .site-header .brand small {
   display: inline-block;
-  margin-top: 6px;
+  margin-top: 5px;
   padding: 5px 10px;
   background: linear-gradient(90deg, #167f83, #10243e);
   color: white;
-  font-size: 11px !important;
+  font-size: 12px !important;
   font-weight: 700;
   letter-spacing: 2px;
   border-radius: 5px;
