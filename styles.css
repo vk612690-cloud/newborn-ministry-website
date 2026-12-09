@@ -50,3 +50,27 @@ input,button{font:inherit}button:disabled{opacity:.5;cursor:not-allowed}
 .site-header .brand small {
   font-size: 16px !important;
 }
+.site-header .brand {
+  gap: 12px;
+  align-items: center;
+}
+
+.site-header .brand strong {
+  font-size: 23px !important;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  color: #10243e;
+}
+
+.site-header .brand small {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 5px 10px;
+  background: linear-gradient(90deg, #167f83, #10243e);
+  color: white;
+  font-size: 11px !important;
+  font-weight: 700;
+  letter-spacing: 2px;
+  border-radius: 5px;
+}
