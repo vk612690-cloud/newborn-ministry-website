@@ -21,3 +21,24 @@ input,button{font:inherit}button:disabled{opacity:.5;cursor:not-allowed}
   font-size: 16px;
   letter-spacing: 2px;
 }
+.brand {
+  gap: 14px;
+}
+
+.brand strong {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #10243e;
+}
+
+.brand small {
+  display: inline-block;
+  background: linear-gradient(90deg, #167f83, #10243e);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  padding: 5px 12px;
+  border-radius: 4px;
+}
