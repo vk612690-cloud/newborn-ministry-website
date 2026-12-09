@@ -13,3 +13,11 @@ input,button{font:inherit}button:disabled{opacity:.5;cursor:not-allowed}
 #records table{width:100%;border-collapse:collapse;font-size:13px}
 #records th,#records td{padding:10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
 #records th{color:var(--navy);background:var(--soft)}
+.brand strong {
+  font-size: 25px;
+}
+
+.brand small {
+  font-size: 16px;
+  letter-spacing: 2px;
+}
