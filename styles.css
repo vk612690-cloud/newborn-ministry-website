@@ -76,3 +76,22 @@ input,button{font:inherit}button:disabled{opacity:.5;cursor:not-allowed}
   letter-spacing: 2px;
   border-radius: 5px;
 }
+.brand-banner {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 8px 15px;
+}
+
+.brand-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+.site-header {
+  display: block;
+  padding: 0;
+}
