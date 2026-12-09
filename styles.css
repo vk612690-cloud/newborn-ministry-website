@@ -42,3 +42,11 @@ input,button{font:inherit}button:disabled{opacity:.5;cursor:not-allowed}
   padding: 5px 12px;
   border-radius: 4px;
 }
+.site-header .brand strong {
+  font-size: 30px !important;
+  font-weight: 800;
+}
+
+.site-header .brand small {
+  font-size: 16px !important;
+}
